@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "QUt43-FHx-7LaeAh7BBM4"
+uri = "file://artifacts/queuefree/public/hero-dosa.png"
+type = "image"
+title = "Hero food shot"
+
+[[generated]]
+id = "jPtsk7UdmvumZybmqZA_E"
+uri = "file://artifacts/queuefree/public/banner-canteen.png"
+type = "image"
+title = "Vendor banner 1"
+
+[[generated]]
+id = "I61xZtJwyKqzI2lhPQj-X"
+uri = "file://artifacts/queuefree/public/banner-bakery.png"
+type = "image"
+title = "Vendor banner 2"

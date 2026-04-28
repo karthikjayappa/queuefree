@@ -1,2 +1,33 @@
 export * from "./generated/api";
-export * from "./generated/types";
+// Re-export types only when they don't conflict with the api.ts zod schemas.
+// See generated/types/index.ts for the full list.
+export type {
+  CouponValidation,
+  CreateOrderInput,
+  CreateOrderItemInput,
+  ErrorResponse,
+  GetVendorReviews200,
+  GetVendorSlots200,
+  HealthStatus,
+  ListFeaturedVendors200,
+  ListMyOrders200,
+  ListMyOrdersParams,
+  ListVendors200,
+  ListVendorsParams,
+  MenuCategoryWithItems,
+  MenuItem,
+  Order,
+  OrderItem,
+  OrderStatus,
+  PaymentStatus,
+  PlatformStats,
+  Review,
+  TimeSlot,
+  VendorCategory,
+  VendorDashboard,
+  VendorDashboardHourlyOrdersItem,
+  VendorDetail,
+  VendorEarnings,
+  VendorEarningsDailyItem,
+  VendorSummary,
+} from "./generated/types";
